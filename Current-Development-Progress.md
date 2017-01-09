@@ -16,7 +16,7 @@ As it stands now almost every facet of the DHCP config can be stored in the DHCP
 
 My installation has ~3,000 subnets so managing that in a flat text file is a no-go for me.
 
-I was hopeful that this last function would be introduced late 2016, but alas it was not.  However Kea 1.2 is supposed to support the ability to accept API calls that alter the running config which means the I may be able to use this functionality in lieu of the subnets being in the kea DB.
+I was hopeful that this last function would be introduced late 2016, but alas it was not.  However Kea 1.2 is supposed to support the ability to accept API calls that alter the running config which means I may be able to use this functionality in lieu of the subnets being in the kea DB.
 
 I will be putting out a participation call in very soon after Kea 1.2 is released to get this project moving.
 
