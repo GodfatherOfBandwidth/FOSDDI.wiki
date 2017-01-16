@@ -4,7 +4,7 @@ I know that my little project is pretty much unknown, but on the off-chance that
 
 ## PHPIPAM:
 
-They devs have never responded to my repeated attempts to contact them.  Which is sad, they make an awesome product and I would love to work with them, even if it is in some small way.
+The devs have never responded to my repeated attempts to contact them.  Which is sad, they make an awesome product and I would love to work with them, even if it is in some small way.
 
 As it stands it looks like I will be modifying PHPIPAM slightly (or heavily depending on how you look at it) to use the same DB as the DHCP server as well as interacting with Bind DNS to update the DNS servers in real-time (if desired).
 
