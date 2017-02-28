@@ -6,9 +6,19 @@ I know that my little project is pretty much unknown, but on the off-chance that
 
 The devs have never responded to my repeated attempts to contact them.  Which is sad, they make an awesome product and I would love to work with them, even if it is in some small way.
 
-As it stands it looks like I will be modifying PHPIPAM slightly (or heavily depending on how you look at it) to use the same DB as the DHCP server as well as interacting with Bind DNS to update the DNS servers in real-time (if desired).
+As it stands it looks like I will be modifying PHPIPAM slightly (or heavily depending on how you look at it).  
+
+Kea is getting a RESTful API!!!!! This makes this project SO much easier!  Before this announcement we were going to have to write complicated SQL statements and try to make sure we were not locking tables while the DHCP server was using them, and all kinds of SQL madness.  But now ... now all that is unnecessary!
+
+Interacting with Kea just got a lot simpler and is only an HTTPS connection away.
+
+We will still likely need to query the Kea DB for pulling the config from Kea into PHPIPAM but that is not a big deal.  Also as the API matures even that may not be necessary, we shall have to see.
 
 ## Kea:
+
+***update***
+Kea is getting a RESTful API in release 1.2, this is excellent news.
+***/update***
 
 This is what has stalled my development for so long.  Kea shows A LOT of promise!  Please don’t get me wrong, it is not a problem with Kea that has stopped me, but rather I am waiting for a specific feature to be implemented that would make my life MUCH easier for this project.
 
