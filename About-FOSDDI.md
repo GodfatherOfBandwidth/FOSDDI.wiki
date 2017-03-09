@@ -28,13 +28,11 @@ Integrating Kea into a DDI platform should be rather straightforward if the nece
 
 =True IPAM at last=
 
-PHPIPAM is a web based GUI for tracking IP address usage and static assignments, this is the tool that your spreadsheet wishes it could be. But it lacks a crucial feature to make it an excellent tool. It cannot interface with your DHCP server or your DNS server. Changes made in the IPAM interface exist only as documentation with a pretty face.
-
-This is where I foresee the bulk of the modification necessary to produce a working DDI solution will take place. Hooks will need to be added in the correct locations that trigger API calls to Kea and also updates to BIND when necessary.
+A custom and modern web interface that can directly interact with the running instances of DHCP and DNS.  An emphasis on visual presentation as a rapid method of conveying the present state of the DHCP/DNS infrastructure is very important.
 
 ==The Plan==
 
-My idea is to use IPAM as a sort of pseudo front-end for BIND and Kea. I have chosen the project PHPIPAM (but that decision is up for debate). I would like to extend PHPIPAM in such a way that one need only ever make changes in the web interface and all necessary configuration directives are then given to the proper server.
+My idea is to use IPAM as a sort of pseudo front-end for BIND and Kea. 
 
 This plan results in a few things:
 
