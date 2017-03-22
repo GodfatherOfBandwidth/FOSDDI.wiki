@@ -1,0 +1,41 @@
+After user runs installer script the user then continues to the GUI setup wizard
+
+Setup wizard should be linear in nature but allow for skipping around the steps if possible.
+
+After each step necessary configs should be written and committed.
+
+GUI setup wizard should flow something like this:
+
+User log in
+
+     Provide default credentials 
+
+Present checklist of items to be completed as a set of buttons
+
+     A simple grid of large buttons each linking to a different config section
+
+          Button for the FOSDDI settings (AD/LDAP integration, etc)
+
+          Button for Clustering setup (MaraiDB Galera, HAProxy, etc)
+
+          Button for DB config
+
+          Button for network config
+
+          Button for Kea connection settings
+
+               Should assist user in generating secure connection method (API key, or whatever ISC is going to use) but not force it.
+
+          Button for BIND connection settings
+
+               Same thing, should assist the user in setting up secure connection method but not force it.
+
+     Provide visual feedback on status of setup sections (Green for done and working, Red for errored or missing sections)
+
+     Issue a sanity check on the entered config to ensure a working system
+
+     System should bounce necessary services after each section is completed 
+
+Modify the config so that the setup GUI is not the default landing page
+
+Move user to the default landing page for normal operation.
