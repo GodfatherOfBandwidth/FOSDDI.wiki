@@ -1,0 +1,38 @@
+User DLs the script from GitHub and runs locally on already installed Ubuntu LTS (whatever latest is)
+
+The script should be very verbose and tell the user everything it is doing, color coding the progress messages would be a good idea.
+
+Also: log everything to the local syslog and a disk log file in the directory of choice (if the user wants)
+
+The script will then follow this workflow:
+
+Display license info and indemnification notice to user
+
+     Require use to accept before install
+
+Notify user of what the script will do.
+
+Determine deployment scenario
+
+     Preferably all services will be located ON the server running the installer
+
+     Do we want to support managing remote servers?
+
+Verify / Install dependencies 
+
+     Some programs may need to be compiled from source
+
+          There may be performance gain opportunities here … it is possible to give the user the option to compile everything from source with optimizations enabled
+
+          It would also ensure the correct options are compiled for optimal functionality 
+
+     Compiling from source will VASTLY increase the install time and may make updates a huge pain
+
+     Best option is probably to setup a private / sponsored PPA and self compile the packages we need with the options we want
+
+Download / Install the FOSSDDI files
+
+Modify necessary configs for HTTP access for the GUI setup.
+
+Give user the option to specify management network(s) (and disallow all other access) but do not force it.
+
